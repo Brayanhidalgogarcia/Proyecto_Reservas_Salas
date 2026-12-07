@@ -532,6 +532,11 @@ watch(() => nuevaReserva.value.fecha, () => {
                             <span v-if="enviando" class="spinner-border spinner-border-sm me-2"></span>
                             {{ enviando ? 'Reservando...' : 'Confirmar Reserva' }}
                         </button>
+
+                        <!-- Aviso institucional discreto al pie del formulario -->
+                        <p class="aviso-institucional text-muted text-center mb-0 mt-2">
+                            <i class="bi bi-info-circle me-1"></i>Sujeto a cambios o cancelación administrativa por eventos institucionales prioritarios.
+                        </p>
                     </form>
                 </div>
             </div>
@@ -623,4 +628,8 @@ watch(() => nuevaReserva.value.fecha, () => {
 .btn-sm { font-size: 0.85rem; }
 .border-dashed { border-style: dashed !important; border-width: 2px !important; }
 .max-w-75 { max-width: 75%; }
+.aviso-institucional {
+  font-size: 0.72rem;
+  line-height: 1.3;
+}
 </style>
